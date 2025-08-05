@@ -1,0 +1,22 @@
+package ToanTuAll;
+
+public class Counter1 {
+
+    int count = 0; // sẽ lấy bộ nhớ mới khi khởi tạo lại class hoặc gọi đến biến này
+
+    Counter1(){
+        count++;
+        System.out.println(count);
+
+    }
+
+    public static void main (String args[]){
+
+        Counter1 c1 = new Counter1(); //Khởi tạo lần 1 // count = 1
+        //Counter2 c2 = new Counter2(); //Khởi tạo lần 2 // count = 2
+        //Counter3 c3 = new Counter3(); //Khởi tạo lần 3 // count = 3
+
+    }
+
+
+}
